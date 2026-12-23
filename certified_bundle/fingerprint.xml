@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <CertifiedProps>
-    <Version>62</Version>
+    <Version>63</Version>
     <Fingerprint>google/bluejay_beta/bluejay:CANARY/ZP11.261120.006/17159518:user/release-keys</Fingerprint>
     <SecurityPatch>2026-12-05</SecurityPatch>
     <InitialSdk>32</InitialSdk>
