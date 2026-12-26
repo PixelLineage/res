@@ -26,6 +26,12 @@ git cherry-pick 8e5d93d4032a89e23a8bf7ade44897888479bd63
 git cherry-pick 8e5d93d4032a89e23a8bf7ade44897888479bd63..57896ac0960755fd91412de2e1fa4149d560a106
 cd ..
 
+# arm-optimized-routines (tmp: drop once AOSP/Lineage updates these string routines)
+cd external/arm-optimized-routines
+git fetch https://github.com/PixelLineage/external_arm-optimized-routines refs/heads/a17
+git cherry-pick 9ba9c9e77230dce834466c339dc5c1219cc74695
+cd ../..
+
 # bootable_recovery
 cd bootable/recovery
 git fetch https://github.com/PixelLineage/bootable_recovery refs/heads/qpr2
