@@ -110,7 +110,7 @@ cd ../..
 cd vendor/lineage
 git fetch https://github.com/PixelLineage/vendor_lineage refs/heads/a17-dec
 git cherry-pick e138dda4b6897c0c65b375efd01bdbd2f390f3b0
-git cherry-pick e138dda4b6897c0c65b375efd01bdbd2f390f3b0..bc405d972c42a91ba8894ef8e023bba1d0e08ed0
+git cherry-pick e138dda4b6897c0c65b375efd01bdbd2f390f3b0..691ea444b8bed63c69267a1a164742b5aff8dfa1
 cd ../..
 
 # settings
