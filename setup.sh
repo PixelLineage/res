@@ -81,9 +81,9 @@ cd ../..
 
 # uclamp sm8250 - optimization
 cd hardware/qcom-caf/sm8250/display
-git fetch https://github.com/PixelLineage/hardware_qcom-caf_sm8250_display refs/heads/q2
-git cherry-pick 4825d10bdbb290b35f5565c988ef5cf2d0697870
-git cherry-pick 4825d10bdbb290b35f5565c988ef5cf2d0697870..5ec1106f9cec0d8ddac10cfd84677e0d15ec9cda
+git fetch https://github.com/PixelLineage/hardware_qcom-caf_sm8250_display refs/heads/a17-dec
+git cherry-pick 612cdb0bd507c9cdfe9920e03c4cd9cc14a6b03c
+git cherry-pick 612cdb0bd507c9cdfe9920e03c4cd9cc14a6b03c..a37740a3c792873ada8c80599ee42b2e21004173
 cd ../../../..
 
 # frameworks/av - lto fix
@@ -108,9 +108,9 @@ cd ../..
 
 # vendor
 cd vendor/lineage
-git fetch https://github.com/PixelLineage/vendor_lineage refs/heads/a17
-git cherry-pick 8f05321584175fe882b0a957348644a4f305efa7
-git cherry-pick 8f05321584175fe882b0a957348644a4f305efa7..0af5d0048abb63da10109fd437d5f52bcece06fc
+git fetch https://github.com/PixelLineage/vendor_lineage refs/heads/a17-dec
+git cherry-pick e138dda4b6897c0c65b375efd01bdbd2f390f3b0
+git cherry-pick e138dda4b6897c0c65b375efd01bdbd2f390f3b0..bc405d972c42a91ba8894ef8e023bba1d0e08ed0
 cd ../..
 
 # settings
@@ -129,9 +129,9 @@ cd ..
 
 # LineageParts
 cd packages/apps/LineageParts
-git fetch https://github.com/PixelLineage/packages_apps_LineageParts refs/heads/q2
-git cherry-pick 7c264d5fb5581e47267129285d0add4c7b53abc8
-git cherry-pick 7c264d5fb5581e47267129285d0add4c7b53abc8..8f10f90265da2575c7c555057ff845c3e9557952
+git fetch https://github.com/PixelLineage/packages_apps_LineageParts refs/heads/a17-dec
+git cherry-pick 9d96910a64b630fcaeb4b07dd4939c728f909f8f
+git cherry-pick 9d96910a64b630fcaeb4b07dd4939c728f909f8f..0077979407861166adbea05cd5c0dcb493895456
 cd ../../..
 
 # settings intelligence
@@ -186,12 +186,6 @@ cd system/security
 git fetch https://github.com/PixelLineage/system_security refs/heads/a17
 git cherry-pick 1723b5654f4acdba0c99f79919f564fe39d0c4ab
 git cherry-pick 1723b5654f4acdba0c99f79919f564fe39d0c4ab..FETCH_HEAD
-cd ../..
-
-# ca-certificates - drop compromised emSign root
-cd system/ca-certificates
-git fetch https://github.com/PixelLineage/system_ca-certificates refs/heads/a17
-git cherry-pick ad59e7afbf280fc991678c049011f1a091720f02
 cd ../..
 
 # hw ximi
