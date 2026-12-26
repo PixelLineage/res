@@ -96,7 +96,7 @@ cd ../..
 cd frameworks/base
 git fetch https://github.com/PixelLineage/frameworks_base refs/heads/a17
 git cherry-pick 6170adad57364a9e7165c6ebab3b4abc0ad2ec59
-git cherry-pick 6170adad57364a9e7165c6ebab3b4abc0ad2ec59..f65619cf82ae50197635cdc81be519dd90925473
+git cherry-pick 6170adad57364a9e7165c6ebab3b4abc0ad2ec59..7cd4c4893ba119193e0bc32be972e58cc8917bb5
 cd ../..
 
 # frameworks/native - optimization
