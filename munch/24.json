@@ -1,16 +1,16 @@
 [
     {
-        "datetime": 1794603047,
+        "datetime": 1798326839,
         "type": "quick",
         "version": "24.0",
         "certified": 63,
         "files": [
             {
-                "filename": "lineage-24.0-20261113-quick-munch.zip",
-                "sha256": "afb4272d636b8a930f34381317acf72e",
-                "size": 2671217357,
-                "url": "https://ota.realquick.in/lineage-24.0-20261113-quick-munch.zip",
-                "os_patch_level": "2026-11-01",
+                "filename": "lineage-24.0-20261226-quick-munch.zip",
+                "sha256": "8c7a31d7b4b3857bf89d68ac962acf87",
+                "size": 2689029154,
+                "url": "https://ota.realquick.in/lineage-24.0-20261226-quick-munch.zip",
+                "os_patch_level": "2026-12-01",
                 "os_sdk_level": 37
             }
         ]
